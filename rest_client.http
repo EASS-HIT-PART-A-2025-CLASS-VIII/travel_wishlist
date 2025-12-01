@@ -1,0 +1,22 @@
+### Create destination
+POST http://localhost:8000/destinations/
+Content-Type: application/json
+
+{
+  "name": "Paris",
+  "country": "France",
+  "category": "city",
+  "estimated_cost": 2000,
+  "priority": 5,
+  "visited": false,
+  "notes": "Try to visit in spring"
+}
+
+### List destinations
+GET http://localhost:8000/destinations/
+
+### Get by id
+GET http://localhost:8000/destinations/1
+
+### Delete
+DELETE http://localhost:8000/destinations/1
