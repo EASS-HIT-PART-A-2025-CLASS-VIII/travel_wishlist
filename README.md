@@ -28,8 +28,8 @@ A backend microservice for tracking travel destinations and trip ideas, built wi
 Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd travel-wishlist-ex1
+git clone https://github.com/EASS-HIT-PART-A-2025-CLASS-VIII/travel_wishlist
+cd travel-wishlist
 ```
 
 Initialize the environment and install dependencies:
