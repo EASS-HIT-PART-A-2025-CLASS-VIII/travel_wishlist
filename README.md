@@ -6,7 +6,7 @@ A backend microservice for tracking travel destinations and trip ideas, built wi
 
 ## 🚀 Features
 
-* **CRUD Operations**: Create, Read, and Delete destinations in your wishlist.
+* **CRUD Operations**: Create, Read, Update (PUT/PATCH), and Delete destinations in your wishlist.
 * **Data Validation**: Robust validation using Pydantic v2 (year, cost, priority, etc.).
 * **Architecture**: Clean separation of concerns (Schemas, Repository, Endpoints).
 * **Testing**: Comprehensive test suite using pytest and FastAPI TestClient.
@@ -90,6 +90,7 @@ pytest -q
 | File | Description |
 |------|-------------|
 | `main.py` | Entry point of the application, registers API routes. |
+| `api.py`  | REST API endpoints. |
 | `schemas.py` | Pydantic data schemas for validation. |
 | `deps.py` | Dependency injection layer (repository wiring). |
 | `repositories/destinations_repo.py` | In-memory data persistence layer. |

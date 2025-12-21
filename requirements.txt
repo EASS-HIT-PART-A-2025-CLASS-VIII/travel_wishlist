@@ -1,4 +1,4 @@
-fastapi
-uvicorn[standard]
-pydantic
-pytest
+fastapi==0.101.1
+pydantic==2.7.2
+uvicorn==0.23.0
+pytest==7.4.2

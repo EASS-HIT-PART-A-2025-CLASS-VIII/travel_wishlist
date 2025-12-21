@@ -18,5 +18,24 @@ GET http://localhost:8000/destinations/
 ### Get by id
 GET http://localhost:8000/destinations/1
 
+### Replace (PUT)
+PUT http://localhost:8000/destinations/1
+Content-Type: application/json
+
+{
+  "name": "Paris Updated",
+  "country": "France",
+  "category": "city",
+  "estimated_cost": 2100,
+  "priority": 5,
+  "visited": true
+}
+
+### Patch
+PATCH http://localhost:8000/destinations/1
+Content-Type: application/json
+
+{ "visited": false }
+
 ### Delete
 DELETE http://localhost:8000/destinations/1
