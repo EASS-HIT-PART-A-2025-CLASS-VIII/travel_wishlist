@@ -37,7 +37,8 @@ def seed_data():
                 "estimated_cost": 2500,
                 "priority": 1,
                 "visited": False,
-                "notes": "Temple tour + Gion."
+                "notes": "Temple tour + Gion.",
+                "favourite": False
             })
             repo.create_destination({
                 "name": "Reykjavik",
@@ -46,7 +47,18 @@ def seed_data():
                 "estimated_cost": 3200,
                 "priority": 2,
                 "visited": False,
-                "notes": "Northern lights."
+                "notes": "Northern lights.",
+                "favourite": False
+            })
+            repo.create_destination({
+                "name": "Paris",
+                "country": "Prance",
+                "category": "culture",
+                "estimated_cost": 500,
+                "priority": 2,
+                "visited": False,
+                "notes": "Eiffel tower tour",
+                "favourite": True
             })
 
 app.include_router(dest_router)
