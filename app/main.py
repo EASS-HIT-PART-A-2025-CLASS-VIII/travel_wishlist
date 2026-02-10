@@ -4,6 +4,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api import router as dest_router
 from app.deps import get_repo
 from app.repositories.destinations_repo import InMemoryDestinationRepository
+from app.api_favorites import router as fav_router
+
 
 app = FastAPI(title="Travel Wishlist API - EX1")
 
@@ -62,3 +64,4 @@ def seed_data():
             })
 
 app.include_router(dest_router)
+app.include_router(fav_router)

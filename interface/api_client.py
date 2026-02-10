@@ -52,3 +52,23 @@ def get_recommendations(source="rule"):
 
 def get_llm_recommendations():
     raise NotImplementedError("LLM recommendations – EX3")
+
+def get_favorites():
+    """Get all favorite destinations"""
+    try:
+        r = requests.get(f"{API_URL}/favorites/")
+        r.raise_for_status()
+        return r.json()
+    except Exception as e:
+        return []
+
+
+def toggle_favourite(destination_id: int):
+    try:
+        resp = requests.post(f"{API_URL}/favorites/{destination_id}")
+        resp.raise_for_status()
+        return True, "Toggled favorite!"
+    except requests.HTTPError as e:
+        return False, f"HTTP Error: {e}"
+    except Exception as e:
+        return False, str(e)
