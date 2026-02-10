@@ -146,11 +146,11 @@ if isinstance(destinations, list):
 
             star = "⭐" if is_fav else "☆"
 
-            if st.button("⭐", key=f"fav_{dest_id}"):
+            if st.button(star, key=f"fav_{dest_id}"):
              ok, msg = toggle_favourite(dest_id)
 
              if ok:
-              st.experimental_rerun()
+              st.rerun()
              else:
               st.error(msg)
         # -----------------------

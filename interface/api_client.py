@@ -23,8 +23,6 @@ def add_destination(name, country, notes, category="culture", estimated_cost=0, 
         return True, ""
     return False, r.text
 
-def toggle_favourite(dest_id, fav):
-    requests.put(f"{API_URL}/destinations/{dest_id}", json={"favourite": fav})
 
 def get_rule_based_recommendations():
     response = requests.get(f"{API_URL}/destinations/recommended")
